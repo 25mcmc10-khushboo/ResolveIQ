@@ -1,0 +1,47 @@
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / React / Vite
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# FAISS indexes and generated vector data
+*.faiss
+*.index
+faiss_index/
+faiss_indexes/
+vector_store/
+
+# Logs and local runtime output
+*.log
+logs/
+*.pid
+
+# Docker local overrides and generated data
+docker-compose.override.yml
+compose.override.yaml
+mysql_data/
