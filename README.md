@@ -19,7 +19,7 @@ ResolveIQ is a planned AI-powered e-commerce customer support and ticket resolut
 3. **Resolution Writer** — drafts a customer-facing response grounded in ticket details and retrieved policy.
 4. **Compliance Auditor** — checks the proposed response for policy alignment, completeness, and risky claims before it is presented.
 
-These are planned components. Day 1 establishes the repository and docs only; it does not implement ticket handling or agent behavior.
+These are planned components. The current repository documents the scaffold, approved policy sources, schema, API contract, and architecture; application behavior is not implemented yet.
 
 ## Resume-aligned engineering scope
 
@@ -40,7 +40,18 @@ backend/              FastAPI backend (planned)
   routes/             API routes (planned)
   eval/               Evaluation and telemetry (planned)
 docs/                 Project documentation and lifecycle log
-data/policies/        Approved policy sources (planned)
+  SCHEMA.md           Planned MySQL 8 logical schema
+  API_CONTRACT.md     Planned React-to-FastAPI REST contract
+  ARCHITECTURE.md     Planned lifecycle, boundaries, and build sequence
+  CODEX_LOG.md        Verified lifecycle outcomes
+data/policies/        Seven approved policy source documents
+  account_and_login.md
+  damaged_or_wrong_items.md
+  escalation_and_sla.md
+  late_delivery_and_lost_packages.md
+  order_cancellations.md
+  payment_issues.md
+  refunds_and_returns.md
 tests/                Automated and stress-test scenarios (planned)
 ```
 
@@ -61,6 +72,6 @@ Use this checklist to capture the lifecycle from problem framing through repeata
 
 Track prompts, models, and verified outcomes by stage in [docs/CODEX_LOG.md](docs/CODEX_LOG.md).
 
-## Day 1 status
+## Current status (Day 3 complete)
 
-Day 1 covers folders and documentation only. Application code, Docker services, database schema, and agent implementations are planned for later days.
+Days 1–3 are complete: repository scaffold, seven policy documents, MySQL schema, API contract, and architecture documentation are in place. Application code starts on Day 4; Docker services and agent implementations remain planned for their scheduled phases.
