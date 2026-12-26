@@ -2,7 +2,7 @@ from datetime import datetime
 from enum import Enum
 from typing import Optional
 from pydantic import BaseModel, EmailStr, Field
-
+from pydantic import BaseModel, ConfigDict, EmailStr, Field
 
 class TicketCategory(str, Enum):
     refund = "Refund"
@@ -31,6 +31,7 @@ class TicketCreate(BaseModel):
 
 
 class TicketOut(TicketCreate):
+    model_config = ConfigDict(from_attributes=True)
     id: int
     priority: str = "medium"
     status: TicketStatus = TicketStatus.open
